@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Generated files
+*.log
+.DS_Store
