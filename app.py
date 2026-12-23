@@ -9,8 +9,24 @@ st.set_page_config(page_title="StockSense | AI Stock Analytics", page_icon="📈
 st.markdown("""
 <style>
 .block-container {padding-top: 1.6rem; max-width: 1400px;}
-[data-testid="stMetric"] {background:#111c2e; border:1px solid #26364d; padding:16px; border-radius:12px;}
-.hero {padding:22px 24px; border-radius:16px; background:linear-gradient(120deg,#101d33,#19385a); margin-bottom:18px;}
+[data-testid="stMetric"] {
+    background:#111c2e;
+    border:1px solid #26364d;
+    padding:16px;
+    border-radius:12px;
+}
+
+[data-testid="stMetricLabel"] {
+    color:#c5d5e8 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color:#ffffff !important;
+}
+
+[data-testid="stMetricDelta"] {
+    color:#8ee6b2 !important;
+}.hero {padding:22px 24px; border-radius:16px; background:linear-gradient(120deg,#101d33,#19385a); margin-bottom:18px;}
 .hero h1 {margin:0; color:#f4f8ff;} .hero p {color:#c5d5e8; margin:6px 0 0;}
 </style>
 """, unsafe_allow_html=True)
